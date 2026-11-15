@@ -30,7 +30,7 @@ $\color{#f9f7f8}\textsf{Solf J.Kimblee yumeshipper!(hypersharing)}$
 <img width="20" height="20" alt="12" src="https://github.com/user-attachments/assets/d9d65dae-2457-4b63-bdd6-0998a7f20283" />
 </p>
 <p align="center">
- $\color{#f9f7f8}\textsf{my name is Ed but i respond to anything}$ 
+ $\color{#f9f7f8}\textsf{most of my links are now on my neocities! i suggest you check it out}$ 
 </p>
 <p align="center">
  $\color{#f9f7f8}\textsf{19 | adhd | infp-t | 5w6 }$

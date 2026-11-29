@@ -2,11 +2,6 @@
 <img width="736" height="414" alt="PhotoshopPreview_Image" src="https://github.com/user-attachments/assets/1cf2747a-dc7d-4e58-afd7-58484fa745f7" />
 </p>
 <p align="center">
-
-
-</p>
-
-<p align="center">
 <img width="75" height="18" alt="24" src="https://github.com/user-attachments/assets/704db884-edd5-4c2e-a84f-42f4ba65fc11" />
 <img width="74" height="18" alt="61" src="https://github.com/user-attachments/assets/87275657-d039-4156-bb6d-6cae455ee66c" />
 <img width="52" height="18" alt="5" src="https://github.com/user-attachments/assets/355147a4-fab1-4578-af22-3a8a50e00892" />
@@ -16,16 +11,12 @@
 <img width="78" height="18" alt="5" src="https://github.com/user-attachments/assets/f5c2dce0-fea7-4ff0-8803-8a0cf1e9b880" />
 <img width="72" height="18" alt="42" src="https://github.com/user-attachments/assets/98deb335-1492-4984-b354-3c6008096b94" />
 </p>
-<p align="center">
-<img width="80" height="15" alt="badgearies" src="https://github.com/user-attachments/assets/0a5c7768-5fdf-4e92-a305-b0fdbfdc9cf6" />
-<img width="80" height="15" alt="books" src="https://github.com/user-attachments/assets/5febd52c-fda5-404c-aa46-9f876669ab28" />
-<img width="80" height="15" alt="monthapril" src="https://github.com/user-attachments/assets/61698874-1edc-47d9-857d-e7c56fcb0b87" />
-<img width="80" height="15" alt="singreed" src="https://github.com/user-attachments/assets/d58a22d4-3d4a-4def-a6fc-0707f4e8c0cd" />
-<img width="80" height="15" alt="sinenvy" src="https://github.com/user-attachments/assets/3156c4cb-d2ef-4009-9abd-b25dc7b8b315" />
-<img width="80" height="15" alt="anime" src="https://github.com/user-attachments/assets/a3645a28-cafb-477d-a58f-7bb60760484e" />
 
+
+<p align="center"
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Jacquard+12&size=29&duration=2984&pause=308&color=89180A&center=true&width=435&lines=%22I+feel+irrational%22;%22So+confrontational%22;%22To+tell+the+truth+I+am%22;%22Getting+away+with+murder%22)](https://git.io/typing-svg)
 </p>
-
 <p align="center">
 <img width="20" height="20" alt="12" src="https://github.com/user-attachments/assets/d9d65dae-2457-4b63-bdd6-0998a7f20283" />
 $\color{#89180a}\textsf{Solf J.Kimblee yumeshipper!(hypersharing)}$ 

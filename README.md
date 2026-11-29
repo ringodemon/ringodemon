@@ -13,11 +13,11 @@
 </p>
 <p align="center"
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Jacquard+12&size=29&duration=2984&pause=308&color=89180A&center=true&width=435&lines=%22I+feel+irrational%22;%22So+confrontational%22;%22To+tell+the+truth+I+am%22;%22Getting+away+with+murder%22)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Jacquard+12&size=29&duration=2984&pause=308&color=89180A&center=true&width=435&height=40&lines=%22I+feel+irrational%22;%22So+confrontational%22;%22To+tell+the+truth+I+am%22;%22Getting+away+with+murder%22)](https://git.io/typing-svg)
 </p>
 <p align="center">
 <img width="20" height="20" alt="12" src="https://github.com/user-attachments/assets/d9d65dae-2457-4b63-bdd6-0998a7f20283" />
-$\color{#89180a}\textsf{Solf J.Kimblee yumeshipper!(hypersharing)}$ 
+$\color{#89180a}\textsf{dmc 3 heaven or hell gamemode expert + very very mentally ill}$ 
 <img width="20" height="20" alt="12" src="https://github.com/user-attachments/assets/d9d65dae-2457-4b63-bdd6-0998a7f20283" />
 </p>
 <p align="center">

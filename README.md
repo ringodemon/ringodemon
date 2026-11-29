@@ -1,8 +1,10 @@
 <p align="center">
-<img width="736" height="736" alt="kimblee (3)" src="https://github.com/user-attachments/assets/1a1adeff-eee2-4cc3-a53e-a7dfd18a7edd" />
+<img width="736" height="414" alt="PhotoshopPreview_Image" src="https://github.com/user-attachments/assets/1cf2747a-dc7d-4e58-afd7-58484fa745f7" />
 </p>
 <p align="center">
-<img width="736" height="126" alt="2026_11_10_0cd_Kleki" src="https://github.com/user-attachments/assets/79a02d26-31dd-48cd-ab7f-510f2d58b8bc" />
+
+
+</p>
 
 <p align="center">
 <img width="75" height="18" alt="24" src="https://github.com/user-attachments/assets/704db884-edd5-4c2e-a84f-42f4ba65fc11" />
@@ -26,53 +28,54 @@
 
 <p align="center">
 <img width="20" height="20" alt="12" src="https://github.com/user-attachments/assets/d9d65dae-2457-4b63-bdd6-0998a7f20283" />
-$\color{#f9f7f8}\textsf{Solf J.Kimblee yumeshipper!(hypersharing)}$ 
+$\color{#89180a}\textsf{Solf J.Kimblee yumeshipper!(hypersharing)}$ 
 <img width="20" height="20" alt="12" src="https://github.com/user-attachments/assets/d9d65dae-2457-4b63-bdd6-0998a7f20283" />
 </p>
 <p align="center">
- $\color{#f9f7f8}\textsf{most of my links are now on my neocities! i suggest you check it out}$ 
+ $\color{#89180a}\textsf{most of my links are now on my neocities! i suggest you check it out}$ 
 </p>
 <p align="center">
- $\color{#f9f7f8}\textsf{19 | adhd | infp-t | 5w6 }$
+ $\color{#89180a}\textsf{19 | adhd | infp-t | 5w6 }$
  </p>
  <p align="center">
 <img width="20" height="20" alt="12" src="https://github.com/user-attachments/assets/d9d65dae-2457-4b63-bdd6-0998a7f20283" />
-$\color{#f9f7f8}\textsf{he/him. pings usually off }$
+$\color{#89180a}\textsf{he/him. pings usually off }$
 <img width="20" height="20" alt="12" src="https://github.com/user-attachments/assets/d9d65dae-2457-4b63-bdd6-0998a7f20283" />
 </p>
 <p align="center">
-$\color{#f9f7f8}\textsf{for pt: c*h heavliy enc ✧ dncopy }$
+$\color{#89180a}\textsf{for pt: c*h heavliy enc ✧ dncopy }$
 </p>
 <p align="center">
-$\color{#f9f7f8}\textsf{if i see c+h i WILL be on you}$
+$\color{#89180a}\textsf{if i see c+h i WILL be on you}$
 <p align="center">
 <img width="20" height="20" alt="12" src="https://github.com/user-attachments/assets/d9d65dae-2457-4b63-bdd6-0998a7f20283" />
-$\color{#f9f7f8}\textsf{i dont really have a dni apart from like the general dni}$
+$\color{#89180a}\textsf{i dont really have a dni apart from like the general dni}$
 <img width="20" height="20" alt="12" src="https://github.com/user-attachments/assets/d9d65dae-2457-4b63-bdd6-0998a7f20283" />
 </p>
 <p align="center">
-<img width="404" height="95" alt="2026_11_10_0ch_Kleki" src="https://github.com/user-attachments/assets/62a006ca-d440-4d99-b3fd-d59f554b22e1" />
+
 </p>
 <p align="center">
-<img width="99" height="56" alt="_solf_j_kimblee_stamp__by_leeechan_d49gx2q-fullview" src="https://github.com/user-attachments/assets/d206f7f2-6edd-4c3d-acaa-e2ffc725b84d" />
-<img width="99" height="56" alt="hardlyatall" src="https://github.com/user-attachments/assets/3ed8e9df-9581-459f-9e29-50c93ec41465" />
-<img width="99" height="56" alt="fmastamp" src="https://github.com/user-attachments/assets/e1b1608b-edd5-4102-8e1a-7a09d08dd5dc" />
-<img width="99" height="56" alt="dbzfivi-0fe4ab6c-307f-412e-8315-b485dba766c5" src="https://github.com/user-attachments/assets/93d1dca0-043f-4962-8578-ea20161c3e8f" />
-<img width="99" height="56" alt="7e0e7a1d" src="https://github.com/user-attachments/assets/242061cc-ba15-4be3-88d5-003cf4d57800" />
-<img width="99" height="56" alt="447defb8" src="https://github.com/user-attachments/assets/a346f640-64c2-4c02-b2ba-f1cdb5902855" />
-<img width="99" height="55" alt="9a367a97" src="https://github.com/user-attachments/assets/f2b2ac2c-b4c9-4391-8584-0fa455359247" />
-<img width="99" height="56" alt="1648629c" src="https://github.com/user-attachments/assets/fd0fc8d9-b062-46d6-a091-314e69a39800" />
+<img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/43517bc5-0e8d-4a24-ba3d-4d64740e36e1" />
+<img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/cdf143a0-cdfc-4fb6-ad5a-ea9ab8d45a8b" />
+<img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/43d6fd13-c74f-4068-a4bc-07341c48d86d" />
+<img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/155e5a05-aa94-4449-8519-dc5833cbec2f" />
+<img width="99" height="56" alt="36" src="https://github.com/user-attachments/assets/213678fb-d1fe-4b4a-ae30-cce70dbf38a6" />
+<img width="99" height="56" alt="30" src="https://github.com/user-attachments/assets/e807df68-c0c0-44a8-b21c-f324c43afaee" />
+<img width="99" height="56" alt="42" src="https://github.com/user-attachments/assets/8e4dc9a4-8174-4145-b751-188b39e6cfcc" />
+<img width="99" height="56" alt="43" src="https://github.com/user-attachments/assets/cc5c618d-8852-4a8c-a4ab-dd15ce0f47c6" />
 </p>
 <p align="center">
-
-
-<img width="350" height="19" alt="image" src="https://github.com/user-attachments/assets/fa006c08-276c-4d59-9f59-f7e0692a9200" />
-<img width="350" height="19" alt="image" src="https://github.com/user-attachments/assets/6350c467-0b30-42e0-b60f-357779b7237b" />
-<img width="350" height="19" alt="image" src="https://github.com/user-attachments/assets/80601651-0b7d-4ad5-89c2-83dd0574ff22" />
-<img width="350" height="20" alt="image" src="https://github.com/user-attachments/assets/694fd794-a620-45a5-92d8-32b507f10d33" />
-<img width="350" height="19" alt="image" src="https://github.com/user-attachments/assets/fe0e15e5-790e-4df9-9df2-b9bc858816eb" />
-<img width="350" height="19" alt="image" src="https://github.com/user-attachments/assets/65957bbf-c39c-40cc-a7ee-2c488a445435" />
-
+<img width="350" height="20" alt="11" src="https://github.com/user-attachments/assets/9d2720af-82fc-47da-8614-f7225a5d88c1" />
+<img width="350" height="20" alt="13" src="https://github.com/user-attachments/assets/bd26a0eb-543f-4f0e-a534-17f8e05612d4" />
+<img width="350" height="19" alt="7" src="https://github.com/user-attachments/assets/6070134f-57f6-444c-a589-84cda5f2b509" />
+<img width="350" height="19" alt="24" src="https://github.com/user-attachments/assets/4734bbb6-5804-4111-9f3c-e9a35c39a0bd" />
+<img width="350" height="19" alt="17" src="https://github.com/user-attachments/assets/649efb00-1d0e-41ad-b0d3-34e9423741ff" />
+<img width="350" height="19" alt="4" src="https://github.com/user-attachments/assets/d9101e67-d46d-46ee-b2d1-5b725f59ac80" />
+<img width="350" height="19" alt="7" src="https://github.com/user-attachments/assets/e53577f2-f271-4751-803a-bc935ab84ec9" />
+<img width="350" height="19" alt="18" src="https://github.com/user-attachments/assets/ea92a91d-984d-4a6b-93c4-6f42b4887b1b" />
+<img width="350" height="19" alt="6" src="https://github.com/user-attachments/assets/0117cff3-966a-43f5-9047-0ade9a8342f6" />
+<img width="350" height="19" alt="Devil_May_Cry_001" src="https://github.com/user-attachments/assets/c74ed05d-31e4-4500-ba91-54acef76679a" />
 
 </p>
 

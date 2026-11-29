@@ -11,8 +11,6 @@
 <img width="78" height="18" alt="5" src="https://github.com/user-attachments/assets/f5c2dce0-fea7-4ff0-8803-8a0cf1e9b880" />
 <img width="72" height="18" alt="42" src="https://github.com/user-attachments/assets/98deb335-1492-4984-b354-3c6008096b94" />
 </p>
-
-
 <p align="center"
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Jacquard+12&size=29&duration=2984&pause=308&color=89180A&center=true&width=435&lines=%22I+feel+irrational%22;%22So+confrontational%22;%22To+tell+the+truth+I+am%22;%22Getting+away+with+murder%22)](https://git.io/typing-svg)

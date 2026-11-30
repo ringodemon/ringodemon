@@ -14,7 +14,7 @@ $\color{#89180a}\textsf{dmc 3 dmd expert + very very mentally ill}$
 <img width="20" height="20" alt="12" src="https://github.com/user-attachments/assets/d9d65dae-2457-4b63-bdd6-0998a7f20283" />
 </p>
 <p align="center">
- $\color{#89180a}\textsf{everythings on neocities/strawpage yes im a html and music lover}$ 
+ $\color{#89180a}\textsf{everythings on neocities/strawpage bc im a html freak}$ 
 </p>
 <p align="center">
  <img width="20" height="20" alt="weapon3" src="https://github.com/user-attachments/assets/db96b96e-3986-486e-94b6-8dad0e53c08b" />

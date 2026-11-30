@@ -14,7 +14,9 @@ $\color{#89180a}\textsf{dmc 3 dmd expert + very very mentally ill}$
 <img width="20" height="20" alt="12" src="https://github.com/user-attachments/assets/d9d65dae-2457-4b63-bdd6-0998a7f20283" />
 </p>
 <p align="center">
- $\color{#89180a}\textsf{everythings on neocities/strawpage bc im a html freak}$ 
+<img width="20" height="20" alt="casino3" src="https://github.com/user-attachments/assets/d0d379b6-8b70-49e7-8c8e-0cee2b65e2cf" />
+$\color{#89180a}\textsf{everythings on neocities/strawpage bc im a html freak}$ 
+<img width="20" height="20" alt="casino3" src="https://github.com/user-attachments/assets/fea44dc0-0a09-4d31-922c-30928d19448e" />
 </p>
 <p align="center">
  <img width="20" height="20" alt="weapon3" src="https://github.com/user-attachments/assets/db96b96e-3986-486e-94b6-8dad0e53c08b" />
@@ -31,8 +33,10 @@ $\color{#89180a}\textsf{he/him. pings usually off }$
 $\color{#89180a}\textsf{for pt: c*h heavliy enc ✧ dncopy }$
 <img width="20" height="20" alt="weapon3" src="https://github.com/user-attachments/assets/db96b96e-3986-486e-94b6-8dad0e53c08b" />
 </p>
-<p align="center">
+<p align="center"> 
+<img width="20" height="20" alt="casino3" src="https://github.com/user-attachments/assets/6e9aa5b5-880b-4193-9e8c-135d9f207c69" />
 $\color{#89180a}\textsf{if i see c+h i WILL be on you}$
+<img width="20" height="20" alt="casino3" src="https://github.com/user-attachments/assets/ada39836-843d-4868-b03a-a983db76099d" />
 <p align="center">
 <img width="20" height="20" alt="12" src="https://github.com/user-attachments/assets/d9d65dae-2457-4b63-bdd6-0998a7f20283" />
 $\color{#89180a}\textsf{i dont really have a dni apart from like the general dni}$

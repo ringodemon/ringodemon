@@ -27,7 +27,9 @@ $\color{#89180a}\textsf{he/him. pings usually off }$
 <img width="20" height="20" alt="12" src="https://github.com/user-attachments/assets/d9d65dae-2457-4b63-bdd6-0998a7f20283" />
 </p>
 <p align="center">
+<img width="20" height="20" alt="weapon3" src="https://github.com/user-attachments/assets/db96b96e-3986-486e-94b6-8dad0e53c08b" />
 $\color{#89180a}\textsf{for pt: c*h heavliy enc ✧ dncopy }$
+<img width="20" height="20" alt="weapon3" src="https://github.com/user-attachments/assets/db96b96e-3986-486e-94b6-8dad0e53c08b" />
 </p>
 <p align="center">
 $\color{#89180a}\textsf{if i see c+h i WILL be on you}$

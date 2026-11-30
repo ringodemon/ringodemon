@@ -17,7 +17,9 @@ $\color{#89180a}\textsf{dmc 3 heaven or hell gamemode expert + very very mentall
  $\color{#89180a}\textsf{most of my links are now on my neocities! i suggest you check it out}$ 
 </p>
 <p align="center">
+ <img width="20" height="20" alt="weapon3" src="https://github.com/user-attachments/assets/db96b96e-3986-486e-94b6-8dad0e53c08b" />
  $\color{#89180a}\textsf{19 | adhd | infp-t | 5w6 }$
+ <img width="20" height="20" alt="weapon3" src="https://github.com/user-attachments/assets/db96b96e-3986-486e-94b6-8dad0e53c08b" />
  </p>
  <p align="center">
 <img width="20" height="20" alt="12" src="https://github.com/user-attachments/assets/d9d65dae-2457-4b63-bdd6-0998a7f20283" />

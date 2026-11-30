@@ -2,18 +2,7 @@
 <img width="736" height="414" alt="PhotoshopPreview_Image" src="https://github.com/user-attachments/assets/1cf2747a-dc7d-4e58-afd7-58484fa745f7" />
 </p>
 <p align="center">
-<img width="75" height="18" alt="24" src="https://github.com/user-attachments/assets/704db884-edd5-4c2e-a84f-42f4ba65fc11" />
-<img width="74" height="18" alt="61" src="https://github.com/user-attachments/assets/87275657-d039-4156-bb6d-6cae455ee66c" />
-<img width="52" height="18" alt="5" src="https://github.com/user-attachments/assets/355147a4-fab1-4578-af22-3a8a50e00892" />
-<img width="69" height="18" alt="10" src="https://github.com/user-attachments/assets/d8e0cce1-de30-4e21-b1b3-130a215f4aaa" />
-<img width="67" height="18" alt="3" src="https://github.com/user-attachments/assets/235ea94a-ac8d-4aa1-96ac-941af8c1d7cb" />
-<img width="80" height="18" alt="1" src="https://github.com/user-attachments/assets/82c08e33-cb59-448e-85c9-c6371e1e0604" />
-<img width="78" height="18" alt="5" src="https://github.com/user-attachments/assets/f5c2dce0-fea7-4ff0-8803-8a0cf1e9b880" />
-<img width="72" height="18" alt="42" src="https://github.com/user-attachments/assets/98deb335-1492-4984-b354-3c6008096b94" />
-</p>
-<p align="center"
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Jacquard+12&size=29&duration=2984&pause=308&color=89180A&center=true&width=435&height=40&lines=%22I+feel+irrational%22;%22So+confrontational%22;%22To+tell+the+truth+I+am%22;%22Getting+away+with+murder%22)](https://git.io/typing-svg)
 </p>
 <p align="center">
 <img width="20" height="20" alt="12" src="https://github.com/user-attachments/assets/d9d65dae-2457-4b63-bdd6-0998a7f20283" />
@@ -77,8 +66,5 @@ $\color{#89180a}\textsf{i dont really have a dni apart from like the general dni
 <img width="99" height="56" alt="77e037b6" src="https://github.com/user-attachments/assets/eef6cded-9e0a-4a6e-8423-aba28ff87085" />
 <img width="99" height="55" alt="720b8c2f" src="https://github.com/user-attachments/assets/7c0f4ad7-c8be-4823-acd3-98c3acfdae69" />
 <img width="99" height="56" alt="8562ac8b" src="https://github.com/user-attachments/assets/08577088-add8-4bfd-bff0-594310d38c3b" />
-<img width="99" height="57" alt="8fa7c9c7" src="https://github.com/user-attachments/assets/a6008846-46e4-444f-8432-a2be3f1c52f2" />
-
-
 </p>
 

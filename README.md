@@ -42,7 +42,7 @@ $\color{#89180a}\textsf{i dont really have a dni apart from like the general dni
 <img width="20" height="20" alt="12" src="https://github.com/user-attachments/assets/d9d65dae-2457-4b63-bdd6-0998a7f20283" />
 </p>
 <p align="center">
-
+<img width="750" height="100" alt="image" src="https://github.com/user-attachments/assets/acb1e63a-5378-4e86-8b9f-afc16f9534d6" />
 </p>
 <p align="center">
 <img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/43517bc5-0e8d-4a24-ba3d-4d64740e36e1" />

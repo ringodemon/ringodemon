@@ -1,5 +1,5 @@
 <p align="center">
-<img width="736" height="736" alt="made by_ me! _3-Photoroom" src="https://github.com/user-attachments/assets/6c46ee32-a2b7-4277-81b3-61ecbc309bf3" />
+<img width="736" height="414" alt="_ (26)" src="https://github.com/user-attachments/assets/39534c5e-a0b0-4e87-9647-75abea3e42d8" />
 </p>
 <p align="center">
 <img width="88" height="31" alt="1html7" src="https://github.com/user-attachments/assets/a0a9a9c0-9ab5-4828-8c21-700a2f2052f4" />
@@ -10,36 +10,36 @@
 </p>
 <p align="center">
 <img width="20" height="20" alt="12" src="https://github.com/user-attachments/assets/d9d65dae-2457-4b63-bdd6-0998a7f20283" />
-$\color{#691523}\textsf{dmc 3 dmd expert + very very mentally ill}$ 
+$\color{#711105}\textsf{dmc 3 dmd expert + very very mentally ill}$ 
 <img width="20" height="20" alt="12" src="https://github.com/user-attachments/assets/d9d65dae-2457-4b63-bdd6-0998a7f20283" />
 </p>
 <p align="center">
 <img width="20" height="20" alt="casino3" src="https://github.com/user-attachments/assets/d0d379b6-8b70-49e7-8c8e-0cee2b65e2cf" />
-$\color{#691523}\textsf{everythings on neocities/strawpage bc im a html freak}$ 
+$\color{#711105}\textsf{everythings on neocities/strawpage bc im a html freak}$ 
 <img width="20" height="20" alt="casino3" src="https://github.com/user-attachments/assets/fea44dc0-0a09-4d31-922c-30928d19448e" />
 </p>
 <p align="center">
  <img width="20" height="20" alt="weapon3" src="https://github.com/user-attachments/assets/db96b96e-3986-486e-94b6-8dad0e53c08b" />
- $\color{#691523}\textsf{19 | adhd | infp-t | 5w6 }$
+ $\color{#711105}\textsf{19 | adhd | infp-t | 5w6 }$
  <img width="20" height="20" alt="weapon3" src="https://github.com/user-attachments/assets/db96b96e-3986-486e-94b6-8dad0e53c08b" />
  </p>
  <p align="center">
 <img width="20" height="20" alt="12" src="https://github.com/user-attachments/assets/d9d65dae-2457-4b63-bdd6-0998a7f20283" />
-$\color{#691523}\textsf{he/him. pings usually off }$
+$\color{#711105}\textsf{he/him. pings usually off }$
 <img width="20" height="20" alt="12" src="https://github.com/user-attachments/assets/d9d65dae-2457-4b63-bdd6-0998a7f20283" />
 </p>
 <p align="center">
 <img width="20" height="20" alt="weapon3" src="https://github.com/user-attachments/assets/db96b96e-3986-486e-94b6-8dad0e53c08b" />
-$\color{#691523}\textsf{for pt: c*h heavliy enc ✧ dncopy }$
+$\color{#711105}\textsf{for pt: c*h heavliy enc ✧ dncopy }$
 <img width="20" height="20" alt="weapon3" src="https://github.com/user-attachments/assets/db96b96e-3986-486e-94b6-8dad0e53c08b" />
 </p>
 <p align="center"> 
 <img width="20" height="20" alt="casino3" src="https://github.com/user-attachments/assets/6e9aa5b5-880b-4193-9e8c-135d9f207c69" />
-$\color{#691523}\textsf{if i see c+h i WILL be on you}$
+$\color{#711105}\textsf{if i see c+h i WILL be on you}$
 <img width="20" height="20" alt="casino3" src="https://github.com/user-attachments/assets/ada39836-843d-4868-b03a-a983db76099d" />
 <p align="center">
 <img width="20" height="20" alt="12" src="https://github.com/user-attachments/assets/d9d65dae-2457-4b63-bdd6-0998a7f20283" />
-$\color{#691523}\textsf{i dont really have a dni apart from like the general dni}$
+$\color{#711105}\textsf{i dont really have a dni apart from like the general dni}$
 <img width="20" height="20" alt="12" src="https://github.com/user-attachments/assets/d9d65dae-2457-4b63-bdd6-0998a7f20283" />
 </p>
 <p align="center">
